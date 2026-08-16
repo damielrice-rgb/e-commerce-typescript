@@ -1,0 +1,5 @@
+In this project, I used TypeScript to organize my code and make sure I was using the correct data types. I used interfaces for the API data and created a Product class to practice OOP. The Product class has properties and methods that I used to calculate discounts and display product information.
+
+One challenge I had was getting the API data to work correctly. I had errors where the products were undefined, which caused problems when using map. I fixed this by making sure my API function returned the products correctly. I also had some issues with missing brackets, imports, and TypeScript errors, but I learned how to read the error messages and fix them step by step.
+
+For asynchronous operations, I used async and await to get the products from the API. I also used try and catch to handle errors. I created custom NetworkError and DataError classes so I could handle different types of errors. Overall, this project helped me understand how TypeScript, OOP, APIs, promises, and error handling work together.
